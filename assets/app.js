@@ -378,8 +378,8 @@ function pintarCiclos() {
       <div class="juntas">
         ${c.juntas.map((j) => `<button class="junta" data-junta="${c.tipo}-${j.n}" data-ciclo="${c.tipo}">
           <span class="junta__top"><span class="junta__n">${j.n}</span>
-            <span class="junta__fecha">${fmtCorto(j.fecha)}</span></span>
-          <span class="junta__txt">${esc(j.corta)}</span>
+            <span class="junta__fecha">${fmtCorto(j.fecha)}${j.hora && !j.hora.startsWith("10:00") ? " · " + esc(j.hora) : ""}</span></span>
+          <span class="junta__txt">${esc(j.expl || j.corta)}</span>
           ${j.nota ? `<span class="junta__nota">${esc(j.nota)}</span>` : ""}
         </button>`).join("")}
       </div>
@@ -613,7 +613,9 @@ function diagnostico(fecha, hora, tipo, id) {
       avisos.push({ n: "medio", t: "Arranca el ciclo", d: "Mover la primera junta corre todas las demás." });
     }
     avisos.push({ n: "bajo", t: "Efecto dominó",
-      d: "El ciclo se arma por quincenas: si mueves esta junta, revisa las que vienen después." });
+      d: tipo === "FORV"
+        ? "El ciclo va una junta por semana: si mueves esta junta, revisa las que vienen después."
+        : "El ciclo se arma por quincenas: si mueves esta junta, revisa las que vienen después." });
   }
 
   if (tipo === "RET") {
@@ -1377,7 +1379,7 @@ function abrirJunta(ciclo, n) {
   const j = c.juntas[+n - 1];
   abrirCajon(`
     <p class="manual__fuente">${esc(c.nombre)} · Junta ${j.n} de 13</p>
-    <h2 class="manual__tema" id="cajonTitulo">${fmtLargo(j.fecha)} · 10:00 a.m. a 12:00 m.</h2>
+    <h2 class="manual__tema" id="cajonTitulo">${fmtLargo(j.fecha)} · ${esc((j.hora || "10:00 a.m.").startsWith("10:00") ? "10:00 a.m. a 12:00 m." : (j.hora || "10:00 a.m."))}</h2>
     <p class="manual__aplica" style="font-size:14.5px;color:var(--tinta)">${esc(j.objetivo)}</p>
     ${j.nota ? `<p class="manual__aplica" style="color:var(--vino);font-style:italic">${esc(j.nota)}</p>` : ""}
     <p class="manual__pag">Objetivo según el Manual, Tabla 3.2 (cap. 3, p. 47). El ciclo completo se explica en la ficha del manual.</p>

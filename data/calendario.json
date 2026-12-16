@@ -1897,7 +1897,9 @@
      "fecha": "2027-02-07",
      "objetivo": "Confidencialidad, presentación del equipo y tema del retiro. El Compañero Espiritual facilita la oración, la reflexión («¿por qué dijiste sí?») y el compartir la fe. El Director revisa los Acuerdos del «Sí».",
      "corta": "Confidencialidad, presentación y Acuerdo del «Sí».",
+     "expl": "Confidencialidad y presentación del equipo. Se comparte el tema del retiro y el «por qué dijiste sí».",
      "nota": "Primera junta del ciclo: se entrega el Manual y el calendario al equipo.",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1905,7 +1907,9 @@
      "fecha": "2027-02-14",
      "objetivo": "El CE facilita oración, meditación y compartir la fe. El ELR analiza cómo reclutar participantes y da cuenta de su reunión con el Equipo Facilitador.",
      "corta": "Reclutamiento de participantes; informe al EF.",
+     "expl": "Cómo reclutar participantes y cómo se rinde cuentas al EF.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1913,7 +1917,9 @@
      "fecha": "2027-02-21",
      "objetivo": "Misa de Comisión. El CE facilita la oración. El ELR revisa el propósito de ACTS, los elementos esenciales y el presupuesto.",
      "corta": "Misa de Comisión; propósito, esenciales y presupuesto.",
+     "expl": "Misa de Comisión en el templo. Se revisan el propósito de ACTS, los esenciales y el presupuesto.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1921,7 +1927,9 @@
      "fecha": "2027-02-28",
      "objetivo": "El CE facilita la oración y el compartir la fe. El ELR anuncia quiénes darán cada testimonio (plática).",
      "corta": "Se anuncian los testimonios (pláticas).",
+     "expl": "Se anuncian quiénes darán cada plática y cómo el equipo los acompaña en la preparación.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1929,7 +1937,9 @@
      "fecha": "2027-03-07",
      "objetivo": "DVD de Servicios y Ministerios (Vía Crucis y Reconciliación). El CE facilita la oración; el ELR anuncia las asignaciones del equipo.",
      "corta": "Vía Crucis y Reconciliación; asignaciones.",
+     "expl": "Vía Crucis y Reconciliación: se asignan los servicios y ministerios de esos momentos.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1937,7 +1947,9 @@
      "fecha": "2027-03-14",
      "objetivo": "DVD de Servicios y Ministerios (Lavado de Pies, Noche de Velas y Ágape). Oración, meditación y compartir la fe.",
      "corta": "Lavado de Pies, Noche de Velas y Ágape.",
+     "expl": "Lavado de Pies, Noche de Velas y Ágape: quién coordina cada uno y qué necesita.",
      "nota": "Última antes del Triduo; la siguiente es el 4 de abril.",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1945,7 +1957,9 @@
      "fecha": "2027-04-04",
      "objetivo": "Oración y compartir la fe. Primera plática con crítica constructiva; preparación de mesas y compañeros de oración.",
      "corta": "Primera plática y crítica constructiva.",
+     "expl": "Primera plática con crítica constructiva; se arman las mesas y los compañeros de oración.",
      "nota": "Se retoma después de Semana Santa.",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1953,7 +1967,9 @@
      "fecha": "2027-04-11",
      "objetivo": "Oración y compartir. Segunda plática y crítica constructiva; preparación de servicios y ministerios; informes del EF.",
      "corta": "Segunda plática; informes del EF.",
+     "expl": "Segunda plática y crítica constructiva; avance de servicios y ministerios e informes del EF.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1961,7 +1977,9 @@
      "fecha": "2027-04-18",
      "objetivo": "Oración y compartir. Tercera plática y crítica constructiva; preparación de servicios y ministerios.",
      "corta": "Tercera plática; servicios y ministerios.",
+     "expl": "Tercera plática y crítica constructiva; revisión de servicios y ministerios pendientes.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1969,7 +1987,9 @@
      "fecha": "2027-04-25",
      "objetivo": "Oración y compartir. Cuarta plática y crítica constructiva; preparación de servicios y ministerios.",
      "corta": "Cuarta plática; servicios y ministerios.",
+     "expl": "Cuarta plática y crítica constructiva; ensayo de la dinámica de los servicios.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1977,7 +1997,9 @@
      "fecha": "2027-05-02",
      "objetivo": "Oración y compartir. Pláticas 5 y 6; preparación de servicios y ministerios.",
      "corta": "Pláticas 5 y 6; servicios y ministerios.",
+     "expl": "Pláticas 5 y 6; revisión de servicios y ministerios y cierre de asignaciones.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1985,7 +2007,9 @@
      "fecha": "2027-05-09",
      "objetivo": "Oración y compartir. Séptima plática; revisión de la agenda; se confirma el centro de retiros.",
      "corta": "Séptima plática; agenda y centro de retiros.",
+     "expl": "Séptima plática; se repasa la agenda del retiro y se confirma el centro de retiros.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     },
     {
@@ -1993,7 +2017,9 @@
      "fecha": "2027-05-16",
      "objetivo": "Oración y compartir. Revisión de la agenda del retiro y entrega de las cartas de amor.",
      "corta": "Agenda del retiro y cartas de amor.",
+     "expl": "Última junta: se repasa la agenda completa del retiro y se entregan las cartas de amor.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORV"
     }
    ],
@@ -2043,7 +2069,9 @@
      "fecha": "2027-04-18",
      "objetivo": "Confidencialidad, presentación del equipo y tema del retiro. El Compañero Espiritual facilita la oración, la reflexión («¿por qué dijiste sí?») y el compartir la fe. El Director revisa los Acuerdos del «Sí».",
      "corta": "Confidencialidad, presentación y Acuerdo del «Sí».",
+     "expl": "Confidencialidad y presentación del equipo. Se comparte el tema del retiro y el «por qué dijiste sí».",
      "nota": "Arranca en abril: da tiempo a reclutar el equipo antes del retiro de octubre.",
+     "hora": "4:00 p.m.",
      "tipo": "FORM"
     },
     {
@@ -2051,7 +2079,9 @@
      "fecha": "2027-05-02",
      "objetivo": "El CE facilita oración, meditación y compartir la fe. El ELR analiza cómo reclutar participantes y da cuenta de su reunión con el Equipo Facilitador.",
      "corta": "Reclutamiento de participantes; informe al EF.",
+     "expl": "Cómo reclutar participantes y cómo se rinde cuentas al EF.",
      "nota": "",
+     "hora": "4:00 p.m.",
      "tipo": "FORM"
     },
     {
@@ -2059,7 +2089,9 @@
      "fecha": "2027-05-16",
      "objetivo": "Misa de Comisión. El CE facilita la oración. El ELR revisa el propósito de ACTS, los elementos esenciales y el presupuesto.",
      "corta": "Misa de Comisión; propósito, esenciales y presupuesto.",
+     "expl": "Misa de Comisión en el templo. Se revisan el propósito de ACTS, los esenciales y el presupuesto.",
      "nota": "",
+     "hora": "4:00 p.m.",
      "tipo": "FORM"
     },
     {
@@ -2067,7 +2099,9 @@
      "fecha": "2027-05-30",
      "objetivo": "El CE facilita la oración y el compartir la fe. El ELR anuncia quiénes darán cada testimonio (plática).",
      "corta": "Se anuncian los testimonios (pláticas).",
+     "expl": "Se anuncian quiénes darán cada plática y cómo el equipo los acompaña en la preparación.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2075,7 +2109,9 @@
      "fecha": "2027-06-13",
      "objetivo": "DVD de Servicios y Ministerios (Vía Crucis y Reconciliación). El CE facilita la oración; el ELR anuncia las asignaciones del equipo.",
      "corta": "Vía Crucis y Reconciliación; asignaciones.",
+     "expl": "Vía Crucis y Reconciliación: se asignan los servicios y ministerios de esos momentos.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2083,7 +2119,9 @@
      "fecha": "2027-06-27",
      "objetivo": "DVD de Servicios y Ministerios (Lavado de Pies, Noche de Velas y Ágape). Oración, meditación y compartir la fe.",
      "corta": "Lavado de Pies, Noche de Velas y Ágape.",
+     "expl": "Lavado de Pies, Noche de Velas y Ágape: quién coordina cada uno y qué necesita.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2091,7 +2129,9 @@
      "fecha": "2027-07-11",
      "objetivo": "Oración y compartir la fe. Primera plática con crítica constructiva; preparación de mesas y compañeros de oración.",
      "corta": "Primera plática y crítica constructiva.",
+     "expl": "Primera plática con crítica constructiva; se arman las mesas y los compañeros de oración.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2099,7 +2139,9 @@
      "fecha": "2027-07-25",
      "objetivo": "Oración y compartir. Segunda plática y crítica constructiva; preparación de servicios y ministerios; informes del EF.",
      "corta": "Segunda plática; informes del EF.",
+     "expl": "Segunda plática y crítica constructiva; avance de servicios y ministerios e informes del EF.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2107,7 +2149,9 @@
      "fecha": "2027-08-08",
      "objetivo": "Oración y compartir. Tercera plática y crítica constructiva; preparación de servicios y ministerios.",
      "corta": "Tercera plática; servicios y ministerios.",
+     "expl": "Tercera plática y crítica constructiva; revisión de servicios y ministerios pendientes.",
      "nota": "Se reanuda después de la fiesta patronal.",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2115,7 +2159,9 @@
      "fecha": "2027-08-22",
      "objetivo": "Oración y compartir. Cuarta plática y crítica constructiva; preparación de servicios y ministerios.",
      "corta": "Cuarta plática; servicios y ministerios.",
+     "expl": "Cuarta plática y crítica constructiva; ensayo de la dinámica de los servicios.",
      "nota": "",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2123,7 +2169,9 @@
      "fecha": "2027-09-05",
      "objetivo": "Oración y compartir. Pláticas 5 y 6; preparación de servicios y ministerios.",
      "corta": "Pláticas 5 y 6; servicios y ministerios.",
+     "expl": "Pláticas 5 y 6; revisión de servicios y ministerios y cierre de asignaciones.",
      "nota": "Última junta antes de la Semana Cívica; se retoma el 26 de septiembre.",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2131,7 +2179,9 @@
      "fecha": "2027-09-26",
      "objetivo": "Oración y compartir. Séptima plática; revisión de la agenda; se confirma el centro de retiros.",
      "corta": "Séptima plática; agenda y centro de retiros.",
+     "expl": "Séptima plática; se repasa la agenda del retiro y se confirma el centro de retiros.",
      "nota": "Primera después de la Semana Morazánica.",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     },
     {
@@ -2139,7 +2189,9 @@
      "fecha": "2027-10-17",
      "objetivo": "Oración y compartir. Revisión de la agenda del retiro y entrega de las cartas de amor.",
      "corta": "Agenda del retiro y cartas de amor.",
+     "expl": "Última junta: se repasa la agenda completa del retiro y se entregan las cartas de amor.",
      "nota": "Cierra el ciclo cuatro días antes del retiro.",
+     "hora": "10:00 a.m.",
      "tipo": "FORM"
     }
    ],
