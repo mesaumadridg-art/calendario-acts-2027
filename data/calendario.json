@@ -69,12 +69,12 @@
  },
  "focos": {
   "1": {
-   "titulo": "Elegir directores en enero y arrancar la formación",
-   "texto": "El EF aprueba calendario y ternas el 4 de enero; el párroco nombra esa misma semana. La formación de varones empieza el 10 de enero y la Cuaresma se acompaña, no se programa."
+   "titulo": "Discutir, aprobar y nombrar directores",
+   "texto": "El calendario se discute el 11 de enero y se termina de cerrar en una segunda sesión. El 25 se aprueba con las ternas y el párroco nombra esa semana. La formación de varones arranca el 7 de febrero."
   },
   "2": {
-   "titulo": "Llevar el XII Retiro de Varones del 8 al 11 de julio",
-   "texto": "Trece juntas cada quince días, con el domingo intermedio libre. Inscripciones cerradas el 4 de julio y el bingo de junio como palanca económica."
+   "titulo": "Arrancar la formación de varones y cerrar el presupuesto",
+   "texto": "Trece juntas seguidas, una por semana, hasta el 16 de mayo: así lo pide el Manual (13 semanas). Inscripciones cerradas el 8 de julio y el bingo de junio como palanca económica."
   },
   "3": {
    "titulo": "Fiesta patronal y recta final del X Retiro de Mujeres",
@@ -87,40 +87,40 @@
  },
  "eventos": [
   {
-   "id": "ef-2027-01-04-1",
-   "fecha": "2027-01-04",
+   "id": "ef-2027-01-11-1",
+   "fecha": "2027-01-11",
    "anio": 2027,
    "mes": 1,
-   "dia": 4,
+   "dia": 11,
    "diaSemana": "lunes",
    "finde": false,
    "hora": "7:00 p.m.",
    "horaMin": 1140,
-   "actividad": "Junta EF #1 · Balance 2026, calendario 2027 y ternas de directores",
+   "actividad": "Discusión del calendario · primera sesión",
    "tipo": "EF",
    "tipoNombre": "Junta del EF",
    "grupo": "equipo-facilitador",
    "responsable": "Facilitador(a) y Co-Facilitador(a)",
    "lugar": "Salón parroquial",
-   "nota": "Documentos: Informe de cierre de los retiros 2026; Calendario anual (este documento)…"
+   "nota": "Primera sesión: se revisa fecha por fecha. Si no se termina, sigue el lunes 18."
   },
   {
-   "id": "forv-2027-01-10-1",
-   "fecha": "2027-01-10",
+   "id": "ef-2027-01-18-1",
+   "fecha": "2027-01-18",
    "anio": 2027,
    "mes": 1,
-   "dia": 10,
-   "diaSemana": "domingo",
-   "finde": true,
-   "hora": "10:00 a.m.",
-   "horaMin": 600,
-   "actividad": "Formación varones · Junta 1",
-   "tipo": "FORV",
-   "tipoNombre": "Formación varones",
-   "grupo": "varones",
-   "responsable": "Director(a) del retiro",
+   "dia": 18,
+   "diaSemana": "lunes",
+   "finde": false,
+   "hora": "7:00 p.m.",
+   "horaMin": 1140,
+   "actividad": "Discusión del calendario · segunda sesión",
+   "tipo": "EF",
+   "tipoNombre": "Junta del EF",
+   "grupo": "equipo-facilitador",
+   "responsable": "Facilitador(a) y Co-Facilitador(a)",
    "lugar": "Salón parroquial",
-   "nota": "Confidencialidad, presentación y Acuerdo del «Sí». Primera junta del ciclo: se entrega el Manual y el calendario al equipo."
+   "nota": "Solo si el 11 de enero no se cierra la discusión. La aprobación y las ternas van en la junta del 25."
   },
   {
    "id": "ef-2027-01-23-1",
@@ -141,40 +141,22 @@
    "nota": "El equipo que organiza también se forma: oración, revisión del año y metas."
   },
   {
-   "id": "forv-2027-01-24-1",
-   "fecha": "2027-01-24",
+   "id": "ef-2027-01-25-1",
+   "fecha": "2027-01-25",
    "anio": 2027,
    "mes": 1,
-   "dia": 24,
-   "diaSemana": "domingo",
-   "finde": true,
-   "hora": "10:00 a.m.",
-   "horaMin": 600,
-   "actividad": "Formación varones · Junta 2",
-   "tipo": "FORV",
-   "tipoNombre": "Formación varones",
-   "grupo": "varones",
-   "responsable": "Director(a) del retiro",
-   "lugar": "Salón parroquial",
-   "nota": "Reclutamiento de participantes; informe al EF."
-  },
-  {
-   "id": "ef-2027-02-01-1",
-   "fecha": "2027-02-01",
-   "anio": 2027,
-   "mes": 2,
-   "dia": 1,
+   "dia": 25,
    "diaSemana": "lunes",
    "finde": false,
    "hora": "7:00 p.m.",
    "horaMin": 1140,
-   "actividad": "Junta EF #2 · Directores nombrados, presupuesto anual y cuota",
+   "actividad": "Junta EF #1 · Calendario aprobado y ternas de directores",
    "tipo": "EF",
    "tipoNombre": "Junta del EF",
    "grupo": "equipo-facilitador",
    "responsable": "Facilitador(a) y Co-Facilitador(a)",
    "lugar": "Salón parroquial",
-   "nota": "Documentos: Acuerdos del «Sí» firmados por los directores; Presupuesto anual y cuota de inscripción…"
+   "nota": "Documentos: Informe de cierre de los retiros 2026; Calendario anual (este documento)…"
   },
   {
    "id": "eco-2027-02-06-1",
@@ -204,13 +186,49 @@
    "finde": true,
    "hora": "10:00 a.m.",
    "horaMin": 600,
-   "actividad": "Formación varones · Junta 3 y Misa de Comisión",
+   "actividad": "Formación varones · Junta 1",
    "tipo": "FORV",
    "tipoNombre": "Formación varones",
    "grupo": "varones",
-   "responsable": "Director(a) del retiro + Párroco",
-   "lugar": "Templo parroquial",
-   "nota": "Misa de Comisión; propósito, esenciales y presupuesto."
+   "responsable": "Director(a) del retiro",
+   "lugar": "Salón parroquial",
+   "nota": "Confidencialidad, presentación y Acuerdo del «Sí». Primera junta del ciclo: se entrega el Manual y el calendario al equipo."
+  },
+  {
+   "id": "ef-2027-02-08-1",
+   "fecha": "2027-02-08",
+   "anio": 2027,
+   "mes": 2,
+   "dia": 8,
+   "diaSemana": "lunes",
+   "finde": false,
+   "hora": "7:00 p.m.",
+   "horaMin": 1140,
+   "actividad": "Junta EF #2 · Directores nombrados, presupuesto anual y cuota",
+   "tipo": "EF",
+   "tipoNombre": "Junta del EF",
+   "grupo": "equipo-facilitador",
+   "responsable": "Facilitador(a) y Co-Facilitador(a)",
+   "lugar": "Salón parroquial",
+   "nota": "Documentos: Acuerdos del «Sí» firmados por los directores; Presupuesto anual y cuota de inscripción…"
+  },
+  {
+   "id": "forv-2027-02-14-1",
+   "fecha": "2027-02-14",
+   "anio": 2027,
+   "mes": 2,
+   "dia": 14,
+   "diaSemana": "domingo",
+   "finde": true,
+   "hora": "10:00 a.m.",
+   "horaMin": 600,
+   "actividad": "Formación varones · Junta 2",
+   "tipo": "FORV",
+   "tipoNombre": "Formación varones",
+   "grupo": "varones",
+   "responsable": "Director(a) del retiro",
+   "lugar": "Salón parroquial",
+   "nota": "Reclutamiento de participantes; informe al EF."
   },
   {
    "id": "cap-2027-02-20-1",
@@ -236,6 +254,24 @@
    "anio": 2027,
    "mes": 2,
    "dia": 21,
+   "diaSemana": "domingo",
+   "finde": true,
+   "hora": "10:00 a.m.",
+   "horaMin": 600,
+   "actividad": "Formación varones · Junta 3 y Misa de Comisión",
+   "tipo": "FORV",
+   "tipoNombre": "Formación varones",
+   "grupo": "varones",
+   "responsable": "Director(a) del retiro + Párroco",
+   "lugar": "Templo parroquial",
+   "nota": "Misa de Comisión; propósito, esenciales y presupuesto."
+  },
+  {
+   "id": "forv-2027-02-28-1",
+   "fecha": "2027-02-28",
+   "anio": 2027,
+   "mes": 2,
+   "dia": 28,
    "diaSemana": "domingo",
    "finde": true,
    "hora": "10:00 a.m.",
@@ -318,7 +354,25 @@
    "grupo": "varones",
    "responsable": "Director(a) del retiro",
    "lugar": "Salón parroquial",
-   "nota": "Lavado de Pies, Noche de Velas y Ágape. Última antes del Triduo; la siguiente es el 11 de abril."
+   "nota": "Lavado de Pies, Noche de Velas y Ágape. Última antes del Triduo; la siguiente es el 4 de abril."
+  },
+  {
+   "id": "forv-2027-04-04-1",
+   "fecha": "2027-04-04",
+   "anio": 2027,
+   "mes": 4,
+   "dia": 4,
+   "diaSemana": "domingo",
+   "finde": true,
+   "hora": "10:00 a.m.",
+   "horaMin": 600,
+   "actividad": "Formación varones · Junta 7",
+   "tipo": "FORV",
+   "tipoNombre": "Formación varones",
+   "grupo": "varones",
+   "responsable": "Director(a) del retiro",
+   "lugar": "Salón parroquial",
+   "nota": "Primera plática y crítica constructiva. Se retoma después de Semana Santa."
   },
   {
    "id": "ef-2027-04-05-1",
@@ -348,13 +402,13 @@
    "finde": true,
    "hora": "10:00 a.m.",
    "horaMin": 600,
-   "actividad": "Formación varones · Junta 7",
+   "actividad": "Formación varones · Junta 8",
    "tipo": "FORV",
    "tipoNombre": "Formación varones",
    "grupo": "varones",
    "responsable": "Director(a) del retiro",
    "lugar": "Salón parroquial",
-   "nota": "Primera plática y crítica constructiva. Se retoma después de Semana Santa."
+   "nota": "Segunda plática; informes del EF."
   },
   {
    "id": "cap-2027-04-17-1",
@@ -375,7 +429,7 @@
    "nota": "Lo sagrado"
   },
   {
-   "id": "form-2027-04-18-1",
+   "id": "forv-2027-04-18-1",
    "fecha": "2027-04-18",
    "anio": 2027,
    "mes": 4,
@@ -384,13 +438,31 @@
    "finde": true,
    "hora": "10:00 a.m.",
    "horaMin": 600,
+   "actividad": "Formación varones · Junta 9",
+   "tipo": "FORV",
+   "tipoNombre": "Formación varones",
+   "grupo": "varones",
+   "responsable": "Director(a) del retiro",
+   "lugar": "Salón parroquial",
+   "nota": "Tercera plática; servicios y ministerios."
+  },
+  {
+   "id": "form-2027-04-18-1",
+   "fecha": "2027-04-18",
+   "anio": 2027,
+   "mes": 4,
+   "dia": 18,
+   "diaSemana": "domingo",
+   "finde": true,
+   "hora": "4:00 p.m.",
+   "horaMin": 960,
    "actividad": "Formación mujeres · Junta 1",
    "tipo": "FORM",
    "tipoNombre": "Formación mujeres",
    "grupo": "mujeres",
    "responsable": "Director(a) del retiro",
    "lugar": "Salón parroquial",
-   "nota": "Confidencialidad, presentación y Acuerdo del «Sí». Arranca en abril: da tiempo a reclutar el equipo antes del retiro de octubre."
+   "nota": "Confidencialidad, presentación y Acuerdo del «Sí». Arranca en abril: da tiempo a reclutar el equipo antes del retiro de octubre. A las 4:00 p.m. mientras el equipo de varones tiene su junta semanal."
   },
   {
    "id": "forv-2027-04-24-1",
@@ -420,13 +492,13 @@
    "finde": true,
    "hora": "10:00 a.m.",
    "horaMin": 600,
-   "actividad": "Formación varones · Junta 8",
+   "actividad": "Formación varones · Junta 10",
    "tipo": "FORV",
    "tipoNombre": "Formación varones",
    "grupo": "varones",
    "responsable": "Director(a) del retiro",
    "lugar": "Salón parroquial",
-   "nota": "Segunda plática; informes del EF."
+   "nota": "Cuarta plática; servicios y ministerios."
   },
   {
    "id": "eco-2027-05-01-1",
@@ -465,7 +537,7 @@
    "nota": "Sorteo el 19 de junio, en el bingo"
   },
   {
-   "id": "form-2027-05-02-1",
+   "id": "forv-2027-05-02-1",
    "fecha": "2027-05-02",
    "anio": 2027,
    "mes": 5,
@@ -474,13 +546,31 @@
    "finde": true,
    "hora": "10:00 a.m.",
    "horaMin": 600,
+   "actividad": "Formación varones · Junta 11",
+   "tipo": "FORV",
+   "tipoNombre": "Formación varones",
+   "grupo": "varones",
+   "responsable": "Director(a) del retiro",
+   "lugar": "Salón parroquial",
+   "nota": "Pláticas 5 y 6; servicios y ministerios."
+  },
+  {
+   "id": "form-2027-05-02-1",
+   "fecha": "2027-05-02",
+   "anio": 2027,
+   "mes": 5,
+   "dia": 2,
+   "diaSemana": "domingo",
+   "finde": true,
+   "hora": "4:00 p.m.",
+   "horaMin": 960,
    "actividad": "Formación mujeres · Junta 2",
    "tipo": "FORM",
    "tipoNombre": "Formación mujeres",
    "grupo": "mujeres",
    "responsable": "Director(a) del retiro",
    "lugar": "Salón parroquial",
-   "nota": "Reclutamiento de participantes; informe al EF."
+   "nota": "Reclutamiento de participantes; informe al EF. A las 4:00 p.m. mientras el equipo de varones tiene su junta semanal."
   },
   {
    "id": "ef-2027-05-03-1",
@@ -528,13 +618,31 @@
    "finde": true,
    "hora": "10:00 a.m.",
    "horaMin": 600,
-   "actividad": "Formación varones · Junta 9",
+   "actividad": "Formación varones · Junta 12",
    "tipo": "FORV",
    "tipoNombre": "Formación varones",
    "grupo": "varones",
    "responsable": "Director(a) del retiro",
    "lugar": "Salón parroquial",
-   "nota": "Tercera plática; servicios y ministerios."
+   "nota": "Séptima plática; agenda y centro de retiros."
+  },
+  {
+   "id": "forv-2027-05-16-1",
+   "fecha": "2027-05-16",
+   "anio": 2027,
+   "mes": 5,
+   "dia": 16,
+   "diaSemana": "domingo",
+   "finde": true,
+   "hora": "10:00 a.m.",
+   "horaMin": 600,
+   "actividad": "Formación varones · Junta 13",
+   "tipo": "FORV",
+   "tipoNombre": "Formación varones",
+   "grupo": "varones",
+   "responsable": "Director(a) del retiro",
+   "lugar": "Salón parroquial",
+   "nota": "Agenda del retiro y cartas de amor. Última junta del ciclo, siete semanas antes del retiro."
   },
   {
    "id": "form-2027-05-16-1",
@@ -544,15 +652,15 @@
    "dia": 16,
    "diaSemana": "domingo",
    "finde": true,
-   "hora": "10:00 a.m.",
-   "horaMin": 600,
+   "hora": "4:00 p.m.",
+   "horaMin": 960,
    "actividad": "Formación mujeres · Junta 3 y Misa de Comisión",
    "tipo": "FORM",
    "tipoNombre": "Formación mujeres",
    "grupo": "mujeres",
    "responsable": "Director(a) del retiro + Párroco",
    "lugar": "Templo parroquial",
-   "nota": "Misa de Comisión; propósito, esenciales y presupuesto. La Misa de Comisión se celebra en la misa de Pentecostés."
+   "nota": "Misa de Comisión; propósito, esenciales y presupuesto. La Misa de Comisión se celebra en la misa de Pentecostés. A las 4:00 p.m. mientras el equipo de varones tiene su junta semanal."
   },
   {
    "id": "cap-2027-05-22-1",
@@ -571,24 +679,6 @@
    "responsable": "Coord. Espiritual + laico formado",
    "lugar": "Salón parroquial",
    "nota": "¿Quién inventó la Biblia?"
-  },
-  {
-   "id": "forv-2027-05-23-1",
-   "fecha": "2027-05-23",
-   "anio": 2027,
-   "mes": 5,
-   "dia": 23,
-   "diaSemana": "domingo",
-   "finde": true,
-   "hora": "10:00 a.m.",
-   "horaMin": 600,
-   "actividad": "Formación varones · Junta 10",
-   "tipo": "FORV",
-   "tipoNombre": "Formación varones",
-   "grupo": "varones",
-   "responsable": "Director(a) del retiro",
-   "lugar": "Salón parroquial",
-   "nota": "Cuarta plática; servicios y ministerios."
   },
   {
    "id": "form-2027-05-30-1",
@@ -625,24 +715,6 @@
    "responsable": "Coord. Espiritual + laico formado",
    "lugar": "Salón parroquial",
    "nota": "Lo que no inventó"
-  },
-  {
-   "id": "forv-2027-06-06-1",
-   "fecha": "2027-06-06",
-   "anio": 2027,
-   "mes": 6,
-   "dia": 6,
-   "diaSemana": "domingo",
-   "finde": true,
-   "hora": "10:00 a.m.",
-   "horaMin": 600,
-   "actividad": "Formación varones · Junta 11",
-   "tipo": "FORV",
-   "tipoNombre": "Formación varones",
-   "grupo": "varones",
-   "responsable": "Director(a) del retiro",
-   "lugar": "Salón parroquial",
-   "nota": "Pláticas 5 y 6; servicios y ministerios."
   },
   {
    "id": "ef-2027-06-07-1",
@@ -699,24 +771,6 @@
    "nota": "Sábado por la tarde. Actividad principal del año"
   },
   {
-   "id": "forv-2027-06-20-1",
-   "fecha": "2027-06-20",
-   "anio": 2027,
-   "mes": 6,
-   "dia": 20,
-   "diaSemana": "domingo",
-   "finde": true,
-   "hora": "10:00 a.m.",
-   "horaMin": 600,
-   "actividad": "Formación varones · Junta 12",
-   "tipo": "FORV",
-   "tipoNombre": "Formación varones",
-   "grupo": "varones",
-   "responsable": "Director(a) del retiro",
-   "lugar": "Salón parroquial",
-   "nota": "Séptima plática; agenda y centro de retiros."
-  },
-  {
    "id": "eco-2027-06-26-1",
    "fecha": "2027-06-26",
    "anio": 2027,
@@ -751,24 +805,6 @@
    "responsable": "Director(a) del retiro",
    "lugar": "Salón parroquial",
    "nota": "Lavado de Pies, Noche de Velas y Ágape."
-  },
-  {
-   "id": "forv-2027-07-04-1",
-   "fecha": "2027-07-04",
-   "anio": 2027,
-   "mes": 7,
-   "dia": 4,
-   "diaSemana": "domingo",
-   "finde": true,
-   "hora": "10:00 a.m.",
-   "horaMin": 600,
-   "actividad": "Formación varones · Junta 13",
-   "tipo": "FORV",
-   "tipoNombre": "Formación varones",
-   "grupo": "varones",
-   "responsable": "Director(a) del retiro",
-   "lugar": "Salón parroquial",
-   "nota": "Agenda del retiro y cartas de amor."
   },
   {
    "id": "hito-2027-07-08-1",
@@ -1716,8 +1752,8 @@
  "juntasEF": [
   {
    "n": 1,
-   "fecha": "2027-01-04",
-   "tema": "Balance 2026, calendario 2027 y ternas de directores",
+   "fecha": "2027-01-25",
+   "tema": "Calendario aprobado y ternas de directores",
    "docs": [
     "Informe de cierre de los retiros 2026",
     "Calendario anual (este documento)",
@@ -1727,7 +1763,7 @@
   },
   {
    "n": 2,
-   "fecha": "2027-02-01",
+   "fecha": "2027-02-08",
    "tema": "Directores nombrados, presupuesto anual y cuota",
    "docs": [
     "Acuerdos del «Sí» firmados por los directores",
@@ -1858,7 +1894,7 @@
    "juntas": [
     {
      "n": 1,
-     "fecha": "2027-01-10",
+     "fecha": "2027-02-07",
      "objetivo": "Confidencialidad, presentación del equipo y tema del retiro. El Compañero Espiritual facilita la oración, la reflexión («¿por qué dijiste sí?») y el compartir la fe. El Director revisa los Acuerdos del «Sí».",
      "corta": "Confidencialidad, presentación y Acuerdo del «Sí».",
      "nota": "Primera junta del ciclo: se entrega el Manual y el calendario al equipo.",
@@ -1866,7 +1902,7 @@
     },
     {
      "n": 2,
-     "fecha": "2027-01-24",
+     "fecha": "2027-02-14",
      "objetivo": "El CE facilita oración, meditación y compartir la fe. El ELR analiza cómo reclutar participantes y da cuenta de su reunión con el Equipo Facilitador.",
      "corta": "Reclutamiento de participantes; informe al EF.",
      "nota": "",
@@ -1874,7 +1910,7 @@
     },
     {
      "n": 3,
-     "fecha": "2027-02-07",
+     "fecha": "2027-02-21",
      "objetivo": "Misa de Comisión. El CE facilita la oración. El ELR revisa el propósito de ACTS, los elementos esenciales y el presupuesto.",
      "corta": "Misa de Comisión; propósito, esenciales y presupuesto.",
      "nota": "",
@@ -1882,7 +1918,7 @@
     },
     {
      "n": 4,
-     "fecha": "2027-02-21",
+     "fecha": "2027-02-28",
      "objetivo": "El CE facilita la oración y el compartir la fe. El ELR anuncia quiénes darán cada testimonio (plática).",
      "corta": "Se anuncian los testimonios (pláticas).",
      "nota": "",
@@ -1901,12 +1937,12 @@
      "fecha": "2027-03-14",
      "objetivo": "DVD de Servicios y Ministerios (Lavado de Pies, Noche de Velas y Ágape). Oración, meditación y compartir la fe.",
      "corta": "Lavado de Pies, Noche de Velas y Ágape.",
-     "nota": "Última antes del Triduo; la siguiente es el 11 de abril.",
+     "nota": "Última antes del Triduo; la siguiente es el 4 de abril.",
      "tipo": "FORV"
     },
     {
      "n": 7,
-     "fecha": "2027-04-11",
+     "fecha": "2027-04-04",
      "objetivo": "Oración y compartir la fe. Primera plática con crítica constructiva; preparación de mesas y compañeros de oración.",
      "corta": "Primera plática y crítica constructiva.",
      "nota": "Se retoma después de Semana Santa.",
@@ -1914,7 +1950,7 @@
     },
     {
      "n": 8,
-     "fecha": "2027-04-25",
+     "fecha": "2027-04-11",
      "objetivo": "Oración y compartir. Segunda plática y crítica constructiva; preparación de servicios y ministerios; informes del EF.",
      "corta": "Segunda plática; informes del EF.",
      "nota": "",
@@ -1922,7 +1958,7 @@
     },
     {
      "n": 9,
-     "fecha": "2027-05-09",
+     "fecha": "2027-04-18",
      "objetivo": "Oración y compartir. Tercera plática y crítica constructiva; preparación de servicios y ministerios.",
      "corta": "Tercera plática; servicios y ministerios.",
      "nota": "",
@@ -1930,7 +1966,7 @@
     },
     {
      "n": 10,
-     "fecha": "2027-05-23",
+     "fecha": "2027-04-25",
      "objetivo": "Oración y compartir. Cuarta plática y crítica constructiva; preparación de servicios y ministerios.",
      "corta": "Cuarta plática; servicios y ministerios.",
      "nota": "",
@@ -1938,7 +1974,7 @@
     },
     {
      "n": 11,
-     "fecha": "2027-06-06",
+     "fecha": "2027-05-02",
      "objetivo": "Oración y compartir. Pláticas 5 y 6; preparación de servicios y ministerios.",
      "corta": "Pláticas 5 y 6; servicios y ministerios.",
      "nota": "",
@@ -1946,7 +1982,7 @@
     },
     {
      "n": 12,
-     "fecha": "2027-06-20",
+     "fecha": "2027-05-09",
      "objetivo": "Oración y compartir. Séptima plática; revisión de la agenda; se confirma el centro de retiros.",
      "corta": "Séptima plática; agenda y centro de retiros.",
      "nota": "",
@@ -1954,16 +1990,16 @@
     },
     {
      "n": 13,
-     "fecha": "2027-07-04",
+     "fecha": "2027-05-16",
      "objetivo": "Oración y compartir. Revisión de la agenda del retiro y entrega de las cartas de amor.",
      "corta": "Agenda del retiro y cartas de amor.",
-     "nota": "",
+     "nota": "Última junta del ciclo, siete semanas antes del retiro.",
      "tipo": "FORV"
     }
    ],
    "extra": [
     {
-     "fecha": "2027-02-07",
+     "fecha": "2027-02-21",
      "hora": "10:00 a.m.",
      "actividad": "Misa de Comisión",
      "detalle": "En la junta 3, dentro de la misa dominical."
@@ -2390,11 +2426,11 @@
   }
  ],
  "resumen": {
-  "eventos": 75,
+  "eventos": 77,
   "porTipo": {
-   "EF": 14,
-   "FORV": 14,
+   "EF": 16,
    "ECO": 13,
+   "FORV": 14,
    "CAP": 10,
    "FORM": 14,
    "HITO": 2,
@@ -2403,12 +2439,12 @@
   },
   "porMes": {
    "1": 4,
-   "2": 5,
+   "2": 7,
    "3": 4,
-   "4": 6,
-   "5": 10,
-   "6": 8,
-   "7": 11,
+   "4": 8,
+   "5": 11,
+   "6": 6,
+   "7": 10,
    "8": 6,
    "9": 5,
    "10": 9,
